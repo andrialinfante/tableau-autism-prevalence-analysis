@@ -4,12 +4,6 @@
 
 This Tableau project examines autism prevalence among U.S. children across time and geography. The analysis explores whether rising prevalence reflects a biological increase or expanded diagnosis, surveillance, reporting, and access to services.
 
-## Dashboard
-
-[View the interactive Tableau dashboard]([https://github.com/andrialinfante/tableau-autism-prevalence-analysis/blob/main/Autism%20Prevalence.twbx])
-
-![Dashboard Preview](images/Prev_Dashboard.png)
-
 ## Data Sources
 
 * CDC autism prevalence data
